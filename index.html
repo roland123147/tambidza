@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F5F5F7"><title>Tambidza — Still good. Still needed.</title><style>
+/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --radius-2xl: 1rem;
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .leading-\[1\.08\] {
+    --tw-leading: 1.08;
+    line-height: 1.08;
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-\[-0\.03em\] {
+    --tw-tracking: -0.03em;
+    letter-spacing: -0.03em;
+  }
+}
+:root {
+  --paper: #F5F5F7;
+  --white: #FFFFFF;
+  --ink: #1D1D1F;
+  --muted: #6E6E73;
+  --red: #6B1D2F;
+  --redDark: #501524;
+  --tone: #E8E8ED;
+  --line: #D2D2D7;
+  --green: #346149;
+  --grey: #777D80;
+  --font: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',sans-serif;
+  --head: var(--font);
+  --body: var(--font);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.45 var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+button,input,select {
+  font: inherit;
+  color: inherit;
+}
+button,a,input,select {
+  touch-action: manipulation;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
+  outline: 3px solid #98616b;
+  outline-offset: 3px;
+}
+h1,h2,h3,p {
+  margin: 0;
+}
+h1,h2,h3 {
+  font-family: var(--font);
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1.08;
+}
+h1 {
+  font-size: clamp(46px,8vw,84px);
+}
+h2 {
+  font-size: clamp(28px,4vw,44px);
+}
+h3 {
+  font-size: 21px;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+}
+p {
+  max-width: 65ch;
+}
+.wrap {
+  width: min(1120px,calc(100% - 40px));
+  margin-inline: auto;
+}
+.top {
+  background: var(--paper);
+}
+.nav {
+  position: relative;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.word {
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+.word i {
+  font-style: normal;
+  color: var(--red);
+}
+.mobilemenu {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: transparent;
+}
+.mobilemenu:hover {
+  background: var(--tone);
+}
+.navlinks {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 60px;
+  z-index: 20;
+  width: min(300px,100%);
+  padding: 8px;
+  background: var(--white);
+  box-shadow: 0 12px 40px #1d1d1f13;
+  border-radius: 16px;
+}
+.navlinks.open {
+  display: grid;
+  gap: 2px;
+}
+.navlink {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  min-height: 44px;
+}
+.navlink:hover,.navlink.active {
+  background: var(--tone);
+}
+.navlink.active {
+  color: var(--red);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 13px 23px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: background .18s ease;
+}
+.btn:hover {
+  background: var(--redDark);
+}
+.btn.out {
+  background: var(--tone);
+  color: var(--ink);
+}
+.btn.out:hover {
+  background: #e5e0d8;
+}
+.btn.light {
+  background: var(--paper);
+  color: var(--red);
+}
+.btn.light:hover {
+  background: white;
+}
+.btn.small {
+  min-height: 44px;
+  padding: 10px 17px;
+  font-size: 14px;
+}
+.link {
+  border: 0;
+  background: transparent;
+  color: var(--red);
+  font-weight: 500;
+  padding: 8px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: 44px;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--muted);
+  background: var(--tone);
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.muted {
+  color: var(--muted);
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 18px;
+  padding: 24px 0 8px;
+}
+.hero-copy {
+  max-width: 560px;
+}
+.hero h1 {
+  margin: 15px 0 16px;
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1.08;
+}
+.hero h1 span {
+  color: var(--red);
+}
+.hero p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 450px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 23px;
+}
+.heroart {
+  background: transparent;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+.heroart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 650px;
+}
+.cloth {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: breeze 5.2s ease-in-out infinite;
+}
+.cloth.a {
+  animation-duration: 4.8s;
+  animation-delay: -.7s;
+}
+.cloth.b {
+  animation-duration: 5.6s;
+  animation-delay: -2.1s;
+}
+.cloth.c {
+  animation-duration: 6s;
+  animation-delay: -3.6s;
+}
+@keyframes breeze {
+  0%,100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+.school-finder {
+  padding: 14px 0 34px;
+  display: grid;
+  gap: 18px;
+  scroll-margin-top: 20px;
+}
+.school-intro p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 7px;
+}
+.searchbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--tone);
+  color: var(--muted);
+  padding: 0 16px;
+  min-height: 52px;
+  border-radius: 999px;
+}
+.searchbox>span {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.searchbox input,.field .searchbox input {
+  min-width: 0;
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  padding: 13px 0;
+  color: var(--ink);
+  min-height: 48px;
+  font-size: 16px;
+}
+.searchbox:focus-within {
+  outline: 2px solid #98616b;
+  outline-offset: 2px;
+}
+.searchbox input:focus-visible {
+  outline: none;
+}
+.quick-schools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 13px;
+}
+.school-chip {
+  border: 0;
+  border-radius: 999px;
+  background: var(--white);
+  padding: 10px 14px;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.school-chip:hover {
+  background: var(--tone);
+}
+.section {
+  padding: 36px 0;
+}
+.sectionhead,.pagehead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.sectionhead h2,.pagehead h1 {
+  margin-top: 12px;
+}
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.steps {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 24px;
+}
+.steps .num {
+  display: block;
+  font-size: 13px;
+  color: var(--red);
+  margin-bottom: 18px;
+  font-weight: 500;
+}
+.steps h3 {
+  margin-bottom: 8px;
+}
+.steps p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.band {
+  background: var(--red);
+  color: var(--paper);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 12px 0 42px;
+  border-radius: 16px;
+}
+.band p {
+  margin-top: 10px;
+  color: #f4e7e7;
+}
+.footer {
+  padding: 24px 0 30px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.footrow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.page {
+  padding: 28px 0 50px;
+  min-height: 70vh;
+}
+.pagehead h1 {
+  font-size: clamp(38px,6vw,66px);
+  margin-bottom: 10px;
+}
+.pagehead p {
+  color: var(--muted);
+}
+.panel {
+  background: var(--white);
+  border: 0;
+  border-radius: 16px;
+  padding: 20px;
+  min-width: 0;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.field label,.field>span {
+  font-size: 13px;
+  font-weight: 500;
+}
+.field input,.field select,select.control,input.control {
+  width: 100%;
+  min-height: 48px;
+  background: var(--tone);
+  border: 0;
+  border-radius: 16px;
+  padding: 11px 14px;
+  color: var(--ink);
+}
+.field input[type=checkbox] {
+  width: 20px;
+  min-height: 20px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.resultsbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 15px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+.product {
+  min-width: 0;
+  border-radius: 16px;
+  background: var(--white);
+  padding: 10px;
+}
+.product .image {
+  aspect-ratio: 1.1;
+  background: var(--tone);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  border-radius: 16px;
+}
+.product .image svg {
+  width: 87%;
+  height: 87%;
+}
+.product .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product .image .type {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 5px 9px;
+  background: var(--paper);
+  font-size: 11px;
+  font-weight: 500;
+  border-radius: 999px;
+}
+.product .price {
+  font: 600 23px/1.1 var(--font);
+  letter-spacing: -.03em;
+  margin: 12px 0 5px;
+}
+.product h3 {
+  font-size: 15px;
+  letter-spacing: -.01em;
+  margin-bottom: 5px;
+}
+.product p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.product .btn {
+  width: 100%;
+  font-size: 13px;
+  padding-inline: 8px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.stack {
+  display: grid;
+  gap: 16px;
+}
+.checkrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+.checkrow label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+}
+.checkrow input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--red);
+}
+.total {
+  font: 600 clamp(45px,6vw,72px)/1 var(--font);
+  letter-spacing: -.04em;
+  color: var(--red);
+}
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: var(--tone);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 20px 0;
+}
+.summary strong {
+  font: 600 24px/1 var(--font);
+  display: block;
+  margin-top: 6px;
+}
+.notice {
+  background: var(--tone);
+  border: 0;
+  border-radius: 16px;
+  padding: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.good {
+  color: var(--green);
+}
+.empty {
+  padding: 32px 14px;
+  text-align: center;
+  color: var(--muted);
+  border: 0;
+  border-radius: 16px;
+  background: var(--tone);
+}
+.upload {
+  min-height: 210px;
+  border: 0;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  background: var(--tone);
+  cursor: pointer;
+  min-width: 0;
+}
+.upload img {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.upload input {
+  max-width: 100%;
+  font-size: 14px;
+}
+.twocol {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 14px;
+}
+.exchangevisual {
+  background: var(--tone);
+  border: 0;
+  border-radius: 16px;
+  padding: 10px;
+}
+.exchangevisual svg {
+  width: 100%;
+  display: block;
+}
+.cyclelist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.cyclelist li {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.tag {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--red);
+}
+.activityrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.activityrow p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.toast {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  background: var(--ink);
+  color: #fff;
+  padding: 14px 20px;
+  max-width: calc(100% - 36px);
+  z-index: 30;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #0002;
+}
+.schoolbtn {
+  min-height: 120px;
+  background: var(--white);
+  border: 0;
+  border-radius: 16px;
+  text-align: left;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--ink);
+}
+.schoolbtn:hover {
+  background: var(--tone);
+}
+.schoolbtn strong {
+  font: 600 21px/1.15 var(--font);
+  letter-spacing: -.025em;
+}
+.schoolbtn span {
+  font-size: 13px;
+  color: var(--muted);
+}
+@media (min-width:700px) {
+  .wrap {
+    width: min(1120px,calc(100% - 72px));
+  }
+  .nav {
+    min-height: 78px;
+  }
+  .hero {
+    grid-template-columns: 1fr 1.12fr;
+    gap: 28px;
+    padding: 44px 0 34px;
+  }
+  .hero h1 {
+    font-size: clamp(48px,6.2vw,84px);
+  }
+  .school-finder {
+    grid-template-columns: .8fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+    padding: 22px 0 38px;
+  }
+  .grid3 {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+  .sectionhead,.pagehead {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+  .band {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 36px;
+  }
+  .footrow {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .split {
+    grid-template-columns: minmax(0,1fr) minmax(0,1.15fr);
+    gap: 24px;
+  }
+  .panel {
+    padding: 25px;
+  }
+  .filters {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+  .products {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+  .product {
+    padding: 14px;
+  }
+  .page {
+    padding: 42px 0 64px;
+  }
+}
+@media (min-width:1050px) {
+  .products {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+  .hero {
+    padding: 50px 0 40px;
+    gap: 44px;
+  }
+}
+@media (max-width:360px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .actions .btn {
+    width: 100%;
+  }
+  .twocol,.filters {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 43px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .cloth {
+    animation: none !important;
+  }
+  .btn {
+    transition: none;
+  }
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+    }
+  }
+}
+
+
+/* Tambidza cool-neutral storefront */
+.top{position:sticky;top:0;z-index:30;background:rgba(245,245,247,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(0,0,0,.05)}
+.eyebrow{background:none;padding:0;color:var(--red);font-weight:650;border-radius:0;font-size:13px;letter-spacing:.01em}
+.hero{padding:44px 0 36px;gap:26px}.hero h1{font-weight:650}.hero p{max-width:36ch}
+.heroart{background:linear-gradient(140deg,#fff,#ececef);border:1px solid #0000000d;border-radius:28px;overflow:hidden;box-shadow:0 4px 20px #00000008}
+.heroart svg{width:100%;max-width:unset}.hero .actions{align-items:center;gap:16px}.hero .btn.out{background:none;color:var(--red);padding:10px 0}.hero .btn.out:hover{text-decoration:underline;background:none}.chevron{display:inline-block;margin-left:5px;transition:transform .18s}.hero .btn.out:hover .chevron{transform:translateX(3px)}
+.school-finder{scroll-margin-top:90px;padding:20px 0 38px}.school-chip{border:1px solid #0000000d;display:inline-flex;align-items:center;gap:7px;text-align:left}.school-chip:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}.steps,.panel,.product,.schoolbtn{border:1px solid #0000000d;box-shadow:0 4px 20px #00000008}.steps{border-radius:24px;padding:28px}.steps .num{font-variant-numeric:tabular-nums;font-family:ui-monospace,monospace}.band{background:radial-gradient(ellipse at top right,#883a4b,var(--red) 65%);border-radius:24px;padding:32px}.btn.light{background:#fff;color:var(--ink)}.footer{border-top:1px solid #D2D2D7;color:#6E6E73}.btn.out:hover{background:#dcdce3}.image{background:#E8E8ED}.btn,.school-chip{transition:background .18s,transform .18s}.btn:active,.school-chip:active{transform:scale(.98)}
+@media(min-width:760px){.hero{padding:48px 0 40px}.steps{min-height:200px}.band{padding:44px}.heroart{min-height:0}.hero .actions{gap:20px}}@media(max-width:360px){.hero .actions .btn{width:auto}.hero{padding-top:26px}.hero .actions{gap:14px}}@media(prefers-reduced-motion:reduce){.btn,.school-chip,.chevron{transition:none!important}}
+
+</style></head><body>
+<header class="top"><div class="wrap nav"><a class="word" href="#home" aria-label="Tambidza home">tambidza<i>.</i></a><button class="mobilemenu rounded-full" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg></button><nav class="navlinks rounded-2xl" id="navlinks" aria-label="Main navigation"><button class="navlink" data-go="home">Home</button><button class="navlink" data-go="schools">Find your school</button><button class="navlink" data-go="market">Find uniforms</button><button class="navlink" data-go="list">Pass one on</button><button class="navlink" data-go="basket">Smart basket</button><button class="navlink" data-go="exchange">The exchange</button><button class="navlink" data-go="activity">My activity</button></nav></div></header>
+<main id="app"></main><footer class="footer"><div class="wrap footrow"><span><strong>tambidza.</strong> &nbsp; From one family to another.</span><span>Team concept demo · Fictional inventory and prices · No live payments or AWS services</span></div></footer><div id="toast" class="toast rounded-2xl" role="status" hidden></div>
+<script>
+
+const schools=['St. Ignatius College','Prince Edward School','Dominican Convent Harare','Harare High School','Girls High School Harare','Churchill School'];
+const types=['Blazer','Shirt','Trousers','Jersey','Tie'];const newPrices={Blazer:80,Shirt:30,Trousers:40,Jersey:35,Tie:10};const sizes={Blazer:['28','30','32','34','36'],Shirt:['28','30','32','34','36'],Trousers:['28','30','32','34','36'],Jersey:['28','30','32','34','36'],Tie:['One size']};const store=(key,fallback)=>{try{return JSON.parse(localStorage.getItem('tambidza-'+key))??fallback}catch{return fallback}};const save=(key,value)=>{try{localStorage.setItem('tambidza-'+key,JSON.stringify(value));return true}catch{return false}};
+const seed=[['Blazer',32,25,'Very good','Sell'],['Shirt',32,10,'Good','Sell'],['Trousers',32,15,'Very good','Sell'],['Jersey',32,12,'Good','Sell'],['Tie','One size',0,'Very good','Donate'],['Blazer',34,30,'Very good','Sell'],['Shirt',30,0,'Good','Donate'],['Jersey',34,0,'Good','Swap'],['Trousers',30,11,'Good','Sell'],['Shirt',34,9,'Good','Sell']].flatMap((x,i)=>[0,1,2,3,4,5].map((s)=>({id:'s'+s+'-'+i,school:schools[s],type:x[0],size:String(x[1]),price:x[2]+(x[2]&&s? s:0),condition:x[3],mode:x[4],owner:'Sample family',photo:''})));
+let listings=store('listings',[]), reserved=store('reserved',[]), swaps=store('swaps',[]), school=store('school',schools[0]);let market={q:'',type:'All',size:'All',mode:'All'}, basket={budget:75,size:'32',needs:[...types]}, photo='', exchangeSchool=school;const all=()=>[...listings,...seed];const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const money=n=>'$'+Number(n).toFixed(Number(n)%1?2:0);const opts=(arr,val)=>arr.map(x=>`<option ${x===val?'selected':''}>${esc(x)}</option>`).join('');const current=()=>location.hash.slice(1)||'home';const go=p=>{if(current()===p)render();else location.hash=p};const toast=msg=>{let el=document.querySelector('#toast');el.textContent=msg;el.hidden=false;clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.hidden=true,3200)};const setSchool=v=>{school=v;exchangeSchool=v;save('school',v)};
+function garment(t,color,extra=''){let art='';let c=color||({Blazer:'#6B1D2F',Shirt:'#fdfaf1',Trousers:'#777d7e',Jersey:'#56647a',Tie:'#6B1D2F'}[t]);const stroke='#544b43';if(t==='Blazer')art=`<path d="M64 26 36 40 12 105 33 115 49 83 46 177H154L151 83 167 115 188 105 164 40 136 26 100 45Z" fill="${c}" stroke="${stroke}" stroke-width="1.3"/><path d="M64 26 100 45 136 26 120 82 100 106 80 82Z" fill="#c5b6a6"/><path d="M64 26 100 45 79 101 51 50Z M136 26 100 45 121 101 149 50Z" fill="${c}" stroke="${stroke}"/><path d="M100 106V177 M57 137H82 M118 137H144 M119 88H142" fill="none" stroke="${stroke}" stroke-width="1.7"/><path d="M125 72h15v12l-7.5 4-7.5-4Z" fill="#c5a36b"/><g fill="#d7b788"><circle cx="105" cy="119" r="3"/><circle cx="105" cy="142" r="3"/></g><path d="M48 90 45 156 M152 90 155 156" stroke="#fff" stroke-opacity=".13" fill="none"/>`;
+else if(t==='Shirt'||t==='Jersey')art=`<path d="M65 26 38 40 13 89 35 100 49 74 47 177H153L151 74 165 100 187 89 162 40 135 26 100 45Z" fill="${c}" stroke="${stroke}" stroke-width="1.2"/><path d="M65 26 100 45 135 26 116 66 100 52 84 66Z" fill="${t==='Shirt'?'#e6dfd2':'#39495d'}" stroke="${stroke}" stroke-width=".7"/>${t==='Shirt'?'<path d="M100 52V176 M118 83h23v23h-23Z" stroke="#bcb3a4" fill="none"/><g fill="#b0a898"><circle cx="105" cy="81" r="2"/><circle cx="105" cy="107" r="2"/><circle cx="105" cy="134" r="2"/></g>':'<path d="M49 164H152" stroke="#364255" stroke-width="7"/>'}<path d="M55 98 51 153 M145 98 149 153" stroke="${stroke}" stroke-opacity=".12" fill="none"/>`;
+else if(t==='Trousers')art=`<path d="M52 23H148L157 180H117L100 78 83 180H43Z" fill="${c}" stroke="${stroke}" stroke-width="1.3"/><path d="M52 40H148 M100 40V78 M60 51l16 17 M140 51l-16 17" stroke="#4f5557" fill="none" stroke-width="1.2"/><path d="M71 82 65 173 M129 82 135 173" fill="none" stroke="#b4b9b7" stroke-opacity=".45"/><circle cx="103" cy="32" r="2.3" fill="#ddd4c1"/>`;
+else art=`<path d="M83 24H117L123 49 107 64 132 158 100 180 68 158 93 64 77 49Z" fill="${c}" stroke="${stroke}"/><path d="M83 24H117L123 49 100 66 77 49Z" fill="#572930"/><path d="M85 94 115 81 M80 118 120 102 M75 141 125 122" stroke="#d9ba85" stroke-width="5"/>`;return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Illustration of ${esc(t)}" role="img"><ellipse cx="100" cy="187" rx="59" ry="5" fill="#544b43" opacity=".07"/>${art}${extra}</svg>`}
+// Each garment is grouped around the midpoint of its clothespins.
+function heroArt(){return `<svg viewBox="0 0 640 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial illustration of a neatly folded white school shirt, maroon blazer and gray trousers">
+<defs><linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#91384b"/><stop offset=".5" stop-color="#6B1D2F"/><stop offset="1" stop-color="#491321"/></linearGradient><linearGradient id="shirt" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9dbe0"/></linearGradient><linearGradient id="pants" x2="1" y2="1"><stop stop-color="#88898e"/><stop offset="1" stop-color="#4c4d54"/></linearGradient><filter id="drop" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="4" dy="12" stdDeviation="12" flood-color="#17171a" flood-opacity=".2"/></filter><pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h4M0 0v4" stroke="#fff" stroke-opacity=".06" stroke-width=".6"/></pattern></defs>
+<ellipse cx="321" cy="398" rx="244" ry="23" fill="#111" opacity=".06"/>
+<g transform="translate(340 155) rotate(8 108 115)" filter="url(#drop)"><rect x="0" y="0" width="218" height="235" rx="12" fill="url(#pants)"/><rect x="0" y="0" width="218" height="235" rx="12" fill="url(#weave)"/><path d="M0 34H218M109 34V235M17 17H201M31 42L59 78M189 42l-28 36" stroke="#34353a" stroke-opacity=".45" stroke-width="2" fill="none"/><path d="M27 89H94M124 89H191" stroke="#b1b2b5" opacity=".4"/><circle cx="109" cy="17" r="4" fill="#25262a"/><path d="M10 224H209" stroke="#2e3033" opacity=".5" stroke-width="2"/></g>
+<g transform="translate(80 146) rotate(-8 113 105)" filter="url(#drop)"><path d="M28 0h172q18 0 18 18v194q0 13-13 13H13Q0 225 0 212V18Q0 0 28 0" fill="url(#shirt)"/><path d="M24 0 74 12 109 40 145 12 194 0 157 66 109 48 61 66Z" fill="#f8f8fa" stroke="#c7c8cd"/><path d="M109 48v177M19 82l18 143M201 82l-18 143M10 215h198" stroke="#b7b9bf" stroke-width="1.4" fill="none"/><path d="M142 86h42v41h-42z" stroke="#bfc1c8" fill="none"/><g fill="#c0c2c9"><circle cx="115" cy="72" r="3"/><circle cx="115" cy="111" r="3"/><circle cx="115" cy="150" r="3"/><circle cx="115" cy="190" r="3"/></g></g>
+<g transform="translate(195 51) rotate(-2 135 130)" filter="url(#drop)"><rect x="0" y="0" width="270" height="299" rx="14" fill="url(#jacket)"/><rect x="0" y="0" width="270" height="299" rx="14" fill="url(#weave)"/><path d="M72 0 135 24 198 0 164 96 135 151 106 96Z" fill="#29252a"/><path d="M72 0 135 24 91 141 35 29Z M198 0 135 24 179 141 235 29Z" fill="#7f3041" stroke="#4c1825" stroke-width="1.5"/><path d="M135 151v148M19 44l18 241M251 44l-18 241M47 220h66M159 220h65M169 104h57" stroke="#451522" stroke-width="2" opacity=".7" fill="none"/><path d="M12 285h246" stroke="#ae5a68" stroke-width="1.5" opacity=".4"/><g fill="#ba9870" stroke="#6a4c39" stroke-width="1"><circle cx="143" cy="173" r="5"/><circle cx="143" cy="209" r="5"/><circle cx="143" cy="245" r="5"/></g><rect x="111" y="13" width="48" height="15" rx="1" fill="#d8d0c5"/><text x="135" y="23" font-size="6" fill="#373337" text-anchor="middle" font-family="sans-serif">SCHOOL UNIFORM</text></g>
+</svg>`;}
+const searchIcon=`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>`;
+function schoolSearch(id,placeholder){return `<div class="searchbox rounded-full"><span>${searchIcon}</span><input type="search" id="${id}" aria-label="Search for a school" placeholder="${placeholder}" autocomplete="off"></div>`;}
+function headerPage(k,title,sub,action=''){return `<div class="pagehead"><div><div class="eyebrow">${k}</div><h1>${title}</h1><p>${sub}</p></div>${action}</div>`}
+function home(){return `<div class="wrap"><section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy"><div class="eyebrow rounded-full">Made for Zimbabwean families</div><h1 id="hero-title" class="font-semibold tracking-[-0.03em] leading-[1.08]">Still good.<br><span>Still needed.</span></h1><p>The uniform your child has outgrown could be just what another family needs. Buy, swap or pass it on, school by school.</p><div class="actions"><button class="btn rounded-full font-medium" id="findSchool">Find a uniform</button><button class="btn rounded-full font-medium out" data-go="list">Pass one on <span class="chevron" aria-hidden="true">›</span></button></div></div>
+  <div class="heroart">${heroArt()}</div>
+</section><section class="school-finder" id="school-finder" aria-labelledby="school-title"><div class="school-intro"><h2 id="school-title">Find your school.</h2><p>Start with the community you already know.</p></div><div class="school-search-area">${schoolSearch('homeSchoolSearch','Search by school name')}<div id="homeSchoolGrid" class="quick-schools">${quickSchools('')}</div></div></section>
+<section class="section how"><div class="sectionhead"><div><div class="eyebrow rounded-full">How it works</div><h2>Small things. Big difference.</h2></div></div><div class="grid3"><div class="steps rounded-2xl"><span class="num">01</span><h3>Find the right fit.</h3><p>Browse uniforms by school, size and what your child needs.</p></div><div class="steps rounded-2xl"><span class="num">02</span><h3>Make your budget go further.</h3><p>Build a smart basket from affordable, available uniforms.</p></div><div class="steps rounded-2xl"><span class="num">03</span><h3>Give, swap or sell.</h3><p>Pass good clothes on to another family.</p></div></div></section><section class="band rounded-2xl"><div><h2>Good things are worth passing on.</h2><p>See how three families can help one another without spending a dollar.</p></div><button class="btn rounded-full font-medium light" data-go="exchange">See the exchange</button></section></div>`}
+function quickSchools(q){let matches=schools.filter(x=>x.toLowerCase().includes(q.trim().toLowerCase()));return matches.length?matches.map(s=>`<button class="school-chip rounded-full" data-school="${esc(s)}">${esc(s)}</button>`).join(''):'<p class="muted" role="status">No matching schools in this prototype.</p>'}
+function schoolPage(){return `<section class="wrap page">${headerPage('01 / Your school','Find your school.','Start with the school your child attends. These are example school communities, not verified partnerships.')}<div class="field" style="max-width:480px;margin-bottom:24px"><label for="schoolSearch">Search for a school</label>${schoolSearch('schoolSearch','Try St. Ignatius or Harare')}</div><div class="grid3" id="schoolGrid">${schoolCards('')}</div></section>`}function schoolCards(q){let list=schools.filter(s=>s.toLowerCase().includes(q.toLowerCase()));return list.length?list.map(s=>`<button class="schoolbtn rounded-2xl" data-school="${esc(s)}"><span>Harare area · Sample community</span><strong>${esc(s)}</strong><span>Browse uniforms</span></button>`).join(''):'<div class="empty rounded-2xl">No matching school in the prototype.</div>'}
+function productCard(x){let r=reserved.includes(x.id);return `<article class="product rounded-2xl"><div class="image">${x.photo?`<img alt="${esc(x.type)}" src="${esc(x.photo)}">`:garment(x.type)}<span class="type">${esc(x.mode==='Donate'?'Donation':x.mode==='Swap'?'Swap only':'For sale')}</span></div><div class="price">${x.mode==='Swap'?'Swap':x.mode==='Donate'?'Free':money(x.price)}</div><h3>${esc(x.type)} · ${esc(x.size)}</h3><p>${esc(x.condition)} · ${esc(x.owner)}</p><button class="btn rounded-full font-medium out small" data-reserve="${esc(x.id)}" ${r?'disabled':''}>${r?'Reserved':x.mode==='Swap'?'Request swap':'Reserve item'}</button></article>`}
+function marketResults(){let found=all().filter(x=>x.school===school&&!reserved.includes(x.id)&&(market.type==='All'||market.type===x.type)&&(market.size==='All'||market.size===x.size||x.size==='One size')&&(market.mode==='All'||market.mode===x.mode)&&`${x.type} ${x.condition} ${x.size}`.toLowerCase().includes(market.q.toLowerCase()));return `<div class="resultsbar"><span>${found.length} available ${found.length===1?'item':'items'}</span><span>USD · Illustrative listings</span></div><div class="products">${found.length?found.map(productCard).join(''):'<div class="empty rounded-2xl" style="grid-column:1/-1">No matching uniforms. Try changing your filters.</div>'}</div>`}
+function marketPage(){return `<section class="wrap page">${headerPage('02 / The marketplace','Good finds.','Browse sample uniforms from your selected school.','<button class="btn rounded-full font-medium out" data-go="schools">Change school</button>')}<div class="field" style="max-width:400px;margin-bottom:18px"><label for="marketSchool">School community</label><select id="marketSchool">${opts(schools,school)}</select></div><div class="filters"><div class="field"><label for="mq">Search uniforms</label><input id="mq" placeholder="Blazer, shirt, size…" value="${esc(market.q)}"></div><div class="field"><label for="mt">Garment</label><select id="mt">${opts(['All',...types],market.type)}</select></div><div class="field"><label for="ms">Size</label><select id="ms">${opts(['All','28','30','32','34','36','One size'],market.size)}</select></div><div class="field"><label for="mm">Listing type</label><select id="mm">${opts(['All','Sell','Swap','Donate'],market.mode)}</select></div></div><div id="marketResults">${marketResults()}</div><div class="actions"><button class="btn rounded-full font-medium" data-go="basket">Build a smart basket</button></div></section>`}
+function basketResult(){let choices=basket.needs.map(t=>all().filter(x=>x.school===school&&x.type===t&&(x.size===basket.size||x.size==='One size')&&x.mode!=='Swap'&&!reserved.includes(x.id)).sort((a,b)=>a.price-b.price||a.id.localeCompare(b.id))[0]);let available=choices.filter(Boolean);let best=[];for(let mask=0;mask<(1<<available.length);mask++){let subset=available.filter((_,i)=>mask&(1<<i));let sum=subset.reduce((a,x)=>a+x.price,0),old=best.reduce((a,x)=>a+x.price,0);if(sum<=basket.budget&&(subset.length>best.length||subset.length===best.length&&sum<old))best=subset}let total=best.reduce((a,x)=>a+x.price,0),baseline=best.reduce((a,x)=>a+newPrices[x.type],0),missing=basket.needs.filter(t=>!best.some(x=>x.type===t));return {best,total,baseline,missing,choices}}
+function basketResults(){let r=basketResult();return `<div class="eyebrow">Your optimized basket</div><div class="total" style="margin:14px 0 8px">${money(r.total)}</div><p class="muted">${r.best.length} of ${basket.needs.length} selected uniform types matched within ${money(basket.budget)}.</p><div class="summary"><div><span class="muted">Equivalent new items</span><strong>${money(r.baseline)}</strong></div><div><span class="muted">Illustrative savings</span><strong class="good">${money(r.baseline-r.total)}</strong></div></div>${r.best.map(x=>`<div class="checkrow"><span><strong>${esc(x.type)}</strong><br><small class="muted">Size ${esc(x.size)} · ${esc(x.mode)}</small></span><strong>${money(x.price)}</strong></div>`).join('')||'<div class="empty rounded-2xl">No items matched within your budget.</div>'}${r.missing.length?`<div class="notice rounded-2xl" style="margin-top:16px">Still needed: ${r.missing.map(esc).join(', ')}. ${r.choices.filter(Boolean).length===basket.needs.length?'Try increasing your budget.':'Some sizes may not be available.'}</div>`:''}<div class="actions"><button class="btn rounded-full font-medium" id="reserveBasket" ${r.best.length?'':'disabled'}>Reserve matched items</button></div><p class="muted" style="font-size:11px;margin-top:12px">Sample retail prices. The optimizer maximizes the number of required types, then minimizes cost. Collection distance and item quality are not optimized in this prototype.</p>`}
+function basketPage(){return `<section class="wrap page">${headerPage('03 / Smart basket','More for less.','Tell us what your child needs. We will find the best combination of available sample items within your budget.')}<div class="split"><div class="panel rounded-2xl stack"><h3>Your requirements</h3><div class="field"><label for="bschool">School</label><select id="bschool">${opts(schools,school)}</select></div><div class="twocol"><div class="field"><label for="bsize">Illustrative clothing size</label><select id="bsize">${opts(['28','30','32','34','36'],basket.size)}</select></div><div class="field"><label for="bbudget">Budget (USD)</label><input id="bbudget" type="number" min="0" max="10000" step="1" value="${basket.budget}"></div></div><div><strong>What do you need?</strong>${types.map(t=>`<div class="checkrow"><label><input type="checkbox" data-need="${t}" ${basket.needs.includes(t)?'checked':''}>${t}</label><small class="muted">${money(newPrices[t])} new*</small></div>`).join('')}</div><p class="muted" style="font-size:12px">*Illustrative reference prices. Confirm real garment measurements before reserving.</p></div><div class="panel rounded-2xl" id="basketResults">${basketResults()}</div></div></section>`}
+function listPage(){return `<section class="wrap page">${headerPage('04 / Pass it on','Outgrown, not forgotten.','Give another family the chance to wear something your child no longer needs.')}<form id="listingForm" class="split"><div class="panel rounded-2xl stack"><h3>Show us the uniform</h3><label class="upload rounded-2xl" for="photo"><div id="photoPreview">${photo?`<img src="${esc(photo)}" alt="Your garment preview">`:'<div style="font-size:32px">＋</div><strong>Add a uniform photograph</strong><p class="muted">A clear photo of the garment and its label works best.</p>'}</div><input type="file" accept="image/*" id="photo" style="margin-top:10px"></label><button class="btn rounded-full font-medium out" id="demoAI" type="button">Try sample AI autofill</button><div class="notice rounded-2xl">AI preview only. This button loads example details, not an analysis of your photo. A live Bedrock model will be connected in the AWS phase.</div></div><div class="panel rounded-2xl stack"><h3>Tell us about it</h3><div class="field"><label for="lschool">School</label><select id="lschool">${opts(schools,school)}</select></div><div class="twocol"><div class="field"><label for="ltype">Garment</label><select id="ltype">${opts(types,'Blazer')}</select></div><div class="field"><label for="lsize">Size</label><select id="lsize">${opts(sizes.Blazer,'32')}</select></div></div><div class="field"><label for="lcondition">Condition</label><select id="lcondition">${opts(['Like new','Very good','Good','Fair'],'Good')}</select></div><div class="twocol"><div class="field"><label for="lmode">How to pass it on</label><select id="lmode">${opts(['Sell','Swap','Donate'],'Sell')}</select></div><div class="field"><label for="lprice">Price (USD)</label><input type="number" id="lprice" min="0" max="10000" step="0.01" required value="20"></div></div><div class="notice rounded-2xl">Please confirm the type, size and condition yourself. No payment is collected.</div><button class="btn rounded-full font-medium" type="submit">Publish sample listing</button></div></form></section>`}
+const families=[{id:'A',name:'Family A',has:'Blazer',size:'32',needs:'Jersey',wantSize:'32'},{id:'B',name:'Family B',has:'Trousers',size:'32',needs:'Blazer',wantSize:'32'},{id:'C',name:'Family C',has:'Jersey',size:'32',needs:'Trousers',wantSize:'32'},{id:'D',name:'Family D',has:'Shirt',size:'30',needs:'Blazer',wantSize:'36'}];let excluded=[];function findCycles(){let f=families.filter(x=>!excluded.includes(x.id)), cycles=[];const edge=(a,b)=>a.id!==b.id&&a.has===b.needs&&a.size===b.wantSize;function walk(path){let last=path.at(-1);if(path.length>=2&&edge(last,path[0])){let ids=path.map(x=>x.id),min=ids.slice().sort()[0];if(ids[0]===min)cycles.push(path.slice())}if(path.length<3)for(let next of f)if(!path.includes(next)&&edge(last,next))walk([...path,next])}for(let first of f)walk([first]);return cycles.sort((a,b)=>b.length-a.length)}
+function exchangeGraphic(c){let pts=c.length===2?[{x:90,y:118},{x:270,y:118}]:[{x:180,y:50},{x:69,y:204},{x:291,y:204}];let svg=`<svg viewBox="0 0 360 270" role="img" aria-label="Graph of compatible family exchanges"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6B1D2F"/></marker></defs>`;c.forEach((f,i)=>{let a=pts[i],b=pts[(i+1)%c.length];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);let sx=a.x+dx/d*44,sy=a.y+dy/d*44,ex=b.x-dx/d*44,ey=b.y-dy/d*44;let bend=c.length===2?(i===0?-35:35):0;svg+=`<path d="M${sx} ${sy} Q${(sx+ex)/2} ${(sy+ey)/2+bend} ${ex} ${ey}" stroke="#6B1D2F" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>`;});c.forEach((f,i)=>{let {x,y}=pts[i];svg+=`<rect x="${x-45}" y="${y-32}" width="90" height="64" rx="16" fill="#F5F5F7"/><text x="${x}" y="${y-8}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="bold" fill="#1D1D1F">${f.name}</text><text x="${x}" y="${y+9}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" fill="#6E6E73">Gives ${f.has}</text><text x="${x}" y="${y+22}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" fill="#6B1D2F">Gets ${f.needs}</text>`});if(c.length===3)svg+=`<text x="180" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="bold" fill="#6B1D2F">Everyone wins.</text><text x="180" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" fill="#6E6E73">No cash exchanged</text>`;return svg+'</svg>'}
+function exchangeResults(){let cs=findCycles(),c=cs[0],key=exchangeSchool+':'+(c||[]).map(x=>x.id).join('');return c?`<div class="eyebrow">Match found · ${c.length} families</div><div class="exchangevisual rounded-2xl" style="margin:16px 0">${exchangeGraphic(c)}</div><h3>One exchange. ${c.length} happy families.</h3><ul class="cyclelist">${c.map((f,i)=>`<li><strong>${f.name}</strong> passes ${f.has==='Trousers'?'a pair of trousers':'a '+f.has.toLowerCase()} to ${c[(i+1)%c.length].name}. <span class="tag">Size ${f.size}</span></li>`).join('')}</ul><div class="actions"><button class="btn rounded-full font-medium" id="acceptSwap" ${swaps.some(s=>s.key===key)?'disabled':''}>${swaps.some(s=>s.key===key)?'Proposal saved':'Save exchange proposal'}</button></div><p class="muted" style="font-size:12px;margin-top:10px">All participating families would need to consent before the exchange takes place.</p>`:'<div class="empty rounded-2xl"><h3>No complete exchange yet.</h3><p>Include all three compatible families to complete the loop.</p></div>'}
+function exchangePage(){return `<section class="wrap page">${headerPage('05 / The Tambidza exchange','Kindness comes full circle.','A blazer for a jersey. A jersey for trousers. The exchange engine finds compatible swaps between families — even when a direct swap is not possible.')}<div class="split"><div class="panel rounded-2xl stack"><h3>Meet the families</h3><div class="field"><label for="eschool">Sample school community</label><select id="eschool">${opts(schools,exchangeSchool)}</select></div><p class="muted">Include or exclude a family to see the graph algorithm recalculate the exchange in real time.</p>${families.map(f=>`<div class="checkrow"><label><input type="checkbox" data-family="${f.id}" ${excluded.includes(f.id)?'':'checked'}><span><strong>${f.name}</strong><br><small>Has ${f.has.toLowerCase()}, size ${f.size}<br>Needs ${f.needs.toLowerCase()}, size ${f.wantSize}</small></span></label></div>`).join('')}<div class="notice rounded-2xl">Fictional families and garments. The prototype actually detects directed exchange cycles of up to three families using garment type and size.</div></div><div class="panel rounded-2xl" id="exchangeResults">${exchangeResults()}</div></div></section>`}
+function activityPage(){let rr=all().filter(x=>reserved.includes(x.id));return `<section class="wrap page">${headerPage('06 / My activity','Your good things.','Manage your local prototype reservations, listings and exchange proposals.')}<div class="grid3"><div class="panel rounded-2xl"><h3>Reservations (${rr.length})</h3>${rr.length?rr.map(x=>`<div class="activityrow"><div><strong>${esc(x.type)} · ${esc(x.size)}</strong><p>${esc(x.school)} · ${money(x.price)}</p></div><button class="link" data-cancel="${esc(x.id)}">Cancel</button></div>`).join(''):'<p class="muted" style="margin-top:15px">No reservations yet.</p>'}<div class="actions"><button class="btn rounded-full font-medium out small" data-go="market">Find uniforms</button></div></div><div class="panel rounded-2xl"><h3>My listings (${listings.length})</h3>${listings.length?listings.map(x=>`<div class="activityrow"><div><strong>${esc(x.type)} · ${esc(x.size)}</strong><p>${esc(x.mode)} · ${money(x.price)}</p></div><button class="link" data-delete="${esc(x.id)}">Remove</button></div>`).join(''):'<p class="muted" style="margin-top:15px">No listed uniforms yet.</p>'}<div class="actions"><button class="btn rounded-full font-medium out small" data-go="list">Pass one on</button></div></div><div class="panel rounded-2xl"><h3>Exchange proposals (${swaps.length})</h3>${swaps.length?swaps.map(s=>`<div class="activityrow"><div><strong>${esc(s.title)}</strong><p>${esc(s.school)} · Awaiting consent</p></div><button class="link" data-withdraw="${esc(s.key)}">Withdraw</button></div>`).join(''):'<p class="muted" style="margin-top:15px">No saved exchange proposals.</p>'}<div class="actions"><button class="btn rounded-full font-medium out small" data-go="exchange">Explore exchanges</button></div></div></div><p class="muted" style="margin-top:20px">Changes are saved in this browser only. They are not shared with other users.</p><button class="link" id="resetDemo" style="margin-top:15px">Reset prototype data</button></section>`}
+const pages={home,schools:schoolPage,market:marketPage,basket:basketPage,list:listPage,exchange:exchangePage,activity:activityPage};function render(){let p=current();if(!pages[p])p='home';document.querySelector('#app').innerHTML=pages[p]();document.querySelectorAll('.navlink').forEach(b=>{b.classList.toggle('active',b.dataset.go===p);if(b.dataset.go===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});document.querySelector('#navlinks').classList.remove('open');document.querySelector('#menu').setAttribute('aria-expanded','false')}
+window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(b.id==='findSchool'){let field=document.querySelector('#homeSchoolSearch');document.querySelector('#school-finder').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});field.focus({preventScroll:true});return}if(d.go){go(d.go);return}if(d.school){setSchool(d.school);go('market');return}if(b.id==='menu'){let open=document.querySelector('#navlinks').classList.toggle('open');b.setAttribute('aria-expanded',open);return}if(d.reserve){reserved.push(d.reserve);save('reserved',reserved);document.querySelector('#marketResults').innerHTML=marketResults();toast('Sample reservation saved. Find it in My activity.');return}if(b.id==='reserveBasket'){let r=basketResult();reserved.push(...r.best.map(x=>x.id));reserved=[...new Set(reserved)];save('reserved',reserved);document.querySelector('#basketResults').innerHTML=basketResults();toast('Matched items reserved in this browser.');go('activity');return}if(b.id==='demoAI'){document.querySelector('#ltype').value='Blazer';document.querySelector('#lsize').innerHTML=opts(sizes.Blazer,'32');document.querySelector('#lcondition').value='Very good';toast('Example autofill loaded. No live AI was used.');return}if(b.id==='acceptSwap'){let c=findCycles()[0];if(!c)return;let key=exchangeSchool+':'+c.map(x=>x.id).join('');if(!swaps.some(x=>x.key===key))swaps.push({key,school:exchangeSchool,title:c.length+'-family exchange'});save('swaps',swaps);document.querySelector('#exchangeResults').innerHTML=exchangeResults();toast('Exchange proposal saved locally.');return}if(d.cancel){reserved=reserved.filter(x=>x!==d.cancel);save('reserved',reserved);render();return}if(d.delete){listings=listings.filter(x=>x.id!==d.delete);reserved=reserved.filter(x=>x!==d.delete);save('listings',listings);save('reserved',reserved);render();return}if(d.withdraw){swaps=swaps.filter(x=>x.key!==d.withdraw);save('swaps',swaps);render();return}if(b.id==='resetDemo'){if(confirm('Reset all your prototype listings, reservations and exchanges?')){listings=[];reserved=[];swaps=[];for(let k of ['listings','reserved','swaps'])save(k,[]);render();toast('Prototype data reset.')}}});
+document.addEventListener('input',e=>{let el=e.target;if(el.id==='homeSchoolSearch')document.querySelector('#homeSchoolGrid').innerHTML=quickSchools(el.value);if(el.id==='schoolSearch')document.querySelector('#schoolGrid').innerHTML=schoolCards(el.value);if(el.id==='mq'){market.q=el.value;document.querySelector('#marketResults').innerHTML=marketResults()}if(el.id==='bbudget'){basket.budget=Math.max(0,Math.min(10000,Number(el.value)||0));document.querySelector('#basketResults').innerHTML=basketResults()}});document.addEventListener('change',e=>{let el=e.target;if(el.id==='marketSchool'){setSchool(el.value);document.querySelector('#marketResults').innerHTML=marketResults()}if(['mt','ms','mm'].includes(el.id)){market[{mt:'type',ms:'size',mm:'mode'}[el.id]]=el.value;document.querySelector('#marketResults').innerHTML=marketResults()}if(el.id==='bschool'){setSchool(el.value);document.querySelector('#basketResults').innerHTML=basketResults()}if(el.id==='bsize'){basket.size=el.value;document.querySelector('#basketResults').innerHTML=basketResults()}if(el.dataset.need){basket.needs=types.filter(t=>document.querySelector(`[data-need="${t}"]`).checked);document.querySelector('#basketResults').innerHTML=basketResults()}if(el.id==='ltype')document.querySelector('#lsize').innerHTML=opts(sizes[el.value],sizes[el.value][0]);if(el.id==='lmode'){let price=document.querySelector('#lprice');price.disabled=el.value!=='Sell';price.value=el.value==='Sell'?20:0}if(el.id==='eschool'){exchangeSchool=el.value;document.querySelector('#exchangeResults').innerHTML=exchangeResults()}if(el.dataset.family){excluded=families.filter(f=>!document.querySelector(`[data-family="${f.id}"]`).checked).map(f=>f.id);document.querySelector('#exchangeResults').innerHTML=exchangeResults()}if(el.id==='photo'&&el.files[0]){let file=el.files[0];if(!/^image\//.test(file.type)){toast('Please choose an image.');return}let url=URL.createObjectURL(file),im=new Image();im.onload=()=>{let canvas=document.createElement('canvas'),scale=Math.min(1,800/Math.max(im.width,im.height));canvas.width=Math.max(1,Math.round(im.width*scale));canvas.height=Math.max(1,Math.round(im.height*scale));canvas.getContext('2d').drawImage(im,0,0,canvas.width,canvas.height);photo=canvas.toDataURL('image/jpeg',.75);URL.revokeObjectURL(url);let p=document.querySelector('#photoPreview');if(p)p.innerHTML=`<img src="${esc(photo)}" alt="Your garment preview">`};im.onerror=()=>{URL.revokeObjectURL(url);toast('Unable to read that image.')};im.src=url}});
+document.addEventListener('submit',e=>{if(e.target.id!=='listingForm')return;e.preventDefault();const val=id=>document.querySelector('#'+id).value;let x={id:'local-'+Date.now(),school:val('lschool'),type:val('ltype'),size:val('lsize'),condition:val('lcondition'),mode:val('lmode'),price:val('lmode')==='Sell'?Number(val('lprice')):0,photo,owner:'Your listing'};listings.unshift(x);let ok=save('listings',listings);photo='';setSchool(x.school);market={q:'',type:'All',size:'All',mode:'All'};toast(ok?'Your sample listing is now visible.':'Listing added for this session; browser storage unavailable.');go('market')});render();
+
+// Close the disclosure menu without changing the page.
+function closeMenu(){document.querySelector('#navlinks').classList.remove('open');document.querySelector('#menu').setAttribute('aria-expanded','false')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('#navlinks').classList.contains('open')){closeMenu();document.querySelector('#menu').focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.nav'))closeMenu()});
+
+</script></body></html>
